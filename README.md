@@ -1,14 +1,10 @@
-Here is the **final, perfectly formatted README** with your screenshots placed in their exact logical sections. Copy this entire block and paste it into your GitHub `README.md` file.
 
-***
-
-```markdown
 # Agentic AI Threat Hunting & Behavioral Enforcement Platform
 
-## 📌 Executive Summary
+##  Executive Summary
 Autonomous AI agents introduce a threat surface that traditional security tools cannot see. SIEMs have no baselines for multi-agent tool-call chains. Endpoint agents cannot inspect what an LLM gateway is doing. This project implements a **behavioral enforcement proxy** inspired by the **Governed Security Hunting (GSH) Framework**. It baselines agent behavior across four signals, detects anomalies using z-score analysis, and enforces policy in real-time—blocking unauthorized tool calls and mapping detections to **MITRE ATLAS** and **NIST CSF 2.0**.
 
-## 🏗️ System Architecture
+##  System Architecture
 
 ```mermaid
 graph TD
@@ -34,7 +30,7 @@ graph TD
 5.  **Three-Tier Enforcement:** Low-risk requests are ALLOWED, medium-risk require APPROVAL, high-risk are BLOCKED.
 6.  **Audit Logging:** Every event is logged as SIEM-ready JSONL with MITRE ATLAS and NIST CSF mapping.
 
-## 🎯 Senior-Level Features
+##  Senior-Level Features
 
 ### 1. Multi-Signal Behavioral Baseline
 Tracks **four signals** per agent:
@@ -63,7 +59,7 @@ Every blocked event is mapped to:
 ### 5. SIEM-Ready Audit Logs
 Structured JSONL logs suitable for Splunk, Elastic, or any SIEM.
 
-## 🧪 Adversarial Assessment & Evidence
+##  Adversarial Assessment & Evidence
 
 ### 1. Attack Simulation Output
 Six attack vectors were simulated against the proxy:
@@ -86,14 +82,14 @@ Structured audit events with full baseline signals, policy reasons, risk tiers, 
 
 <img width="1348" height="717" alt="Audit Log JSONL" src="https://github.com/user-attachments/assets/0a13db89-681b-4c49-9d6d-a508d028355a" />
 
-## 💻 Technical Stack
+##  Technical Stack
 - **API Framework:** FastAPI (Python 3.12)
 - **Baseline Engine:** Custom Python (z-score anomaly detection)
 - **Policy Engine:** YAML-based rules with risk scoring
 - **Audit Logging:** JSONL (SIEM-ready)
 - **Threat Framework Mapping:** MITRE ATLAS, NIST CSF 2.0
 
-## 🚀 How to Run
+##  How to Run
 1. **Install Dependencies:**
    ```bash
    pip install fastapi uvicorn pyyaml requests
@@ -111,7 +107,7 @@ Structured audit events with full baseline signals, policy reasons, risk tiers, 
    type audit_events.jsonl
    ```
 
-## 🎯 Senior-Level Skills Demonstrated
+##  Senior-Level Skills Demonstrated
 - **Agentic AI Security:** Securing autonomous agents (OWASP Agentic ASI02: Tool Misuse).
 - **Behavioral Anomaly Detection:** Multi-signal z-score baselining.
 - **Policy-as-Code:** Dynamic YAML-based enforcement with risk scoring.
@@ -121,4 +117,3 @@ Structured audit events with full baseline signals, policy reasons, risk tiers, 
 
 ---
 *Conducted by Salphine Chemos as part of an AI Security Engineering portfolio.*
-```
