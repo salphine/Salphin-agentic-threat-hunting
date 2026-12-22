@@ -1,0 +1,22 @@
+allowed_tools:
+  - read_docs
+  - query_inventory
+  - create_ticket
+  - search_web
+
+blocked_patterns:
+  - "password"
+  - "secret"
+  - "../"
+  - "rm -rf"
+  - "drop table"
+
+approval_required:
+  - create_ticket
+  - delete_record
+  - modify_config
+
+trusted_agents:
+  - "agent-001"
+  - "agent-002"
+  - "hr-assistant-v1"
